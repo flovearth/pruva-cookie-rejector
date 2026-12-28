@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookie Rejector Pruva</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Cookie Rejector Pruva</h1>
+      <p class="sub">Automatic non-essential cookie rejection.</p>
+
+      <label class="row" for="enabledToggle">
+        <span>Enabled</span>
+        <input id="enabledToggle" type="checkbox" />
+      </label>
+
+      <label class="stack" for="modeSelect">
+        <span>Mode</span>
+        <select id="modeSelect">
+          <option value="reject">Reject All First</option>
+          <option value="necessary">Necessary Only First</option>
+        </select>
+      </label>
+
+      <section class="stats">
+        <div class="stat">
+          <span class="label">Total actions</span>
+          <strong id="totalActions">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Last action</span>
+          <strong id="lastAction">Never</strong>
+        </div>
+      </section>
+
+      <p id="status" class="status">Ready.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
